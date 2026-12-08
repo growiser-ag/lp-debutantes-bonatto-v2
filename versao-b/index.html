@@ -69,6 +69,49 @@ header nav a:hover{color:#EE006C}
 .hotb{background:#EE006C;color:#FFFFFF}
 .softb{background:#FFD8E0;color:#000000}
 
+
+/* blocos editoriais (base da versão A) */
+.wrap{max-width:1328px;margin:0 auto}
+.h2{margin:0;font-size:46px;line-height:1.12;font-weight:500;letter-spacing:-.015em}
+.acv{background:#FFD8E0;padding:120px 56px}
+.acvw{display:flex;flex-wrap:wrap-reverse;gap:48px 72px;align-items:center}
+.acvt{flex:1 1 380px;min-width:0;max-width:480px}
+.acvt p{margin:20px 0 0;font-size:18px;line-height:1.7;font-weight:300}
+.collage{flex:1.4 1 480px;min-width:0;position:relative;width:100%;aspect-ratio:6/5}
+.collage img{position:absolute;object-fit:cover;border-radius:16px}
+.collage .cbow{left:-2%;top:-6%;width:34%;height:auto;opacity:.16;border-radius:0}
+.collage .c1{right:0;top:0;width:56%;height:88%;object-position:50% 25%}
+.collage .c2{left:6%;top:24%;width:40%;height:62%;box-shadow:0 0 0 10px #FFD8E0;z-index:2}
+.collage .c3{left:38%;bottom:0;width:24%;height:34%;object-position:50% 20%;box-shadow:0 0 0 10px #FFD8E0;z-index:3}
+.badge{position:absolute;left:36%;top:4%;width:21%;aspect-ratio:1;border-radius:999px;background:#EE006C;color:#FFFFFF;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-12deg);z-index:4;font-size:clamp(11px,1.3vw,17px);font-weight:600;line-height:1.25;padding:10px}
+.mom{background:#000000;color:#FFFFFF;padding:110px 56px}
+.momh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{border-radius:999px;padding:12px 24px;font-size:16px;font-weight:500;cursor:pointer;min-height:44px;border:1px solid rgba(255,255,255,.45);background:transparent;color:#FFFFFF;transition:background .2s,color .2s}
+.tabs button:hover{border-color:#FFFFFF}
+.tabs button[aria-selected="true"]{background:#FFD8E0;border-color:#FFD8E0;color:#000000}
+.momb{display:flex;flex-wrap:wrap-reverse;gap:40px 72px;align-items:center;margin-top:48px}
+.momt{flex:1 1 340px;min-width:0;max-width:460px}
+.momq{margin:0;font-size:28px;line-height:1.45;font-weight:300}
+.momn{margin:24px 0 0;font-size:16px;line-height:1.7;color:#FFD8E0}
+.momv{flex:1.3 1 480px;min-width:0;display:flex;justify-content:flex-end;padding-right:4%}
+.vbox{position:relative;height:760px;aspect-ratio:9/16}
+.vbox video{width:100%;height:100%;object-fit:cover;border-radius:18px;background:#1a1a1a;display:block}
+.vbox img{position:absolute;right:78%;bottom:64px;width:62%;aspect-ratio:3/4;height:auto;object-fit:cover;border-radius:16px;box-shadow:0 0 0 10px #000000;z-index:2}
+.momtag{position:absolute;right:18px;top:18px;background:#EE006C;color:#FFFFFF;border-radius:999px;padding:8px 18px;font-size:14px;font-weight:600;z-index:2}
+.atl{background:#FFFFFF;padding:120px 56px}
+.atlw{display:flex;flex-wrap:wrap;gap:72px;align-items:center}
+.atimg{flex:1 1 380px;min-width:0;max-width:540px;position:relative;width:100%;aspect-ratio:540/720}
+.atimg img{position:absolute;object-fit:cover;border-radius:16px}
+.atimg .a1{left:0;top:0;width:78%;height:100%;object-position:50% 20%}
+.atimg .a2{right:0;bottom:56px;width:46%;height:46%;box-shadow:0 0 0 10px #FFFFFF}
+.atimg::before{content:"";position:absolute;left:-28px;top:-28px;width:55%;height:45%;background:#FFD8E0;border-radius:16px}
+.atlt{flex:1 1 420px;min-width:0;max-width:600px}
+.atlt p{margin:20px 0 0;font-size:18px;line-height:1.75;font-weight:300}
+.atf{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px 40px;margin-top:36px;padding-top:30px;border-top:1px solid #FFA5C2}
+.atf strong{display:block;font-size:16px;font-weight:600}
+.atf span{display:block;margin-top:6px;font-size:16px;line-height:1.6;font-weight:300}
+
 /* titles */
 .title{display:flex;align-items:center;justify-content:center;gap:26px;padding:80px 24px 44px;text-align:center}
 .title h2{margin:0;font-size:40px;line-height:1.15;font-weight:300;letter-spacing:-.01em}
@@ -177,6 +220,13 @@ footer .bottom{max-width:1240px;margin:0 auto;border-top:1px solid rgba(255,255,
   .tri{grid-template-columns:1fr 1fr;min-height:0}
   .tri .block{grid-column:1 / -1;order:2;padding:48px 24px}
   .tri>img,.tri>video{height:300px;order:1}
+  .acv,.mom,.atl{padding:72px 20px}
+  .h2{font-size:32px}
+  .momv{flex-basis:100%;padding-right:0}
+  .vbox{height:auto;width:70%}
+  .vbox img{width:56%;right:74%;bottom:30px;box-shadow:0 0 0 6px #000000}
+  .momq{font-size:22px}
+  .atimg::before{left:-12px;top:-12px}
   .title{padding:60px 20px 30px;gap:14px}
   .title h2{font-size:28px}
   .title img{width:34px}
@@ -217,9 +267,9 @@ footer .bottom{max-width:1240px;margin:0 auto;border-top:1px solid rgba(255,255,
 
 <section class="hero">
   <div class="trip" aria-hidden="true">
-    <video class="on" autoplay muted loop playsinline preload="auto" poster="v1.jpg"><source src="v1.mp4" type="video/mp4"></video>
-    <video autoplay muted loop playsinline preload="auto" poster="v2.jpg"><source src="v2.mp4" type="video/mp4"></video>
-    <video autoplay muted loop playsinline preload="auto" poster="v4.jpg"><source src="v4.mp4" type="video/mp4"></video>
+    <video class="on" autoplay muted loop playsinline preload="auto" poster="h1.jpg"><source src="h1.mp4" type="video/mp4"></video>
+    <video autoplay muted loop playsinline preload="auto" poster="h2.jpg"><source src="h2.mp4" type="video/mp4"></video>
+    <video autoplay muted loop playsinline preload="auto" poster="h3.jpg"><source src="h3.mp4" type="video/mp4"></video>
   </div>
   <div class="shade"></div>
   <img class="biglogo" src="../assets/logo-horiz-white.svg" alt="">
@@ -239,38 +289,47 @@ footer .bottom{max-width:1240px;margin:0 auto;border-top:1px solid rgba(255,255,
   <img src="../assets/logo-bowtop-pink.svg" alt="" aria-hidden="true" style="transform:scaleX(-1)">
 </section>
 
-<section id="acervo" class="tri">
-  <img src="../assets/acervo-7.jpg" alt="Debutante em vestido pink sob arco de flores" loading="lazy" style="object-position:50% 25%">
-  <div class="block hotb">
-    <img src="../assets/logo-bowtop-white.svg" alt="" aria-hidden="true" style="height:58px;width:auto">
-    <h2>O vestido dos seus 15 anos, para alugar</h2>
-    <p>Nosso acervo reúne vestidos prontos para você provar, se encontrar e se apaixonar. Nossa equipe realiza os ajustes necessários para um caimento impecável.</p>
-    <button type="button" class="pill" data-open>vem provar! <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<section id="acervo" class="acv">
+  <div class="wrap acvw">
+    <div class="acvt">
+      <h2 class="h2">O vestido dos seus 15 anos, para alugar.</h2>
+      <p>Nosso acervo reúne vestidos prontos para você provar, se encontrar e se apaixonar.</p>
+      <p>Nossa equipe realiza os ajustes necessários, respeitando as características de cada modelo, para proporcionar um caimento impecável.</p>
+      <button type="button" class="pill hot" data-open style="margin-top:32px">Quero provar no ateliê <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <div class="collage">
+      <img src="../assets/logo-bowtop-pink.svg" alt="" aria-hidden="true" class="cbow">
+      <img src="../assets/acervo-7.jpg" alt="Debutante em vestido pink sob arco de flores" class="c1" loading="lazy">
+      <img src="../assets/acervo-3.jpg" alt="Debutante de frente girando em vestido azul-claro com babado no ombro" class="c2" loading="lazy">
+      <img src="../assets/acervo-1.jpg" alt="Debutante em vestido pink com luvas, entre flores cor-de-rosa" class="c3" loading="lazy">
+      <div class="badge" aria-hidden="true">Prove,<br>ajuste<br>e brilhe</div>
+    </div>
   </div>
-  <img src="../assets/p4017.jpg" alt="Debutante de frente em vestido pink de babados, com luvas" loading="lazy" style="object-position:50% 20%">
 </section>
 
-<section id="momentos">
-  <div class="title">
-    <img src="../assets/logo-bowtop-pink.svg" alt="" aria-hidden="true">
-    <h2>Uma noite, três entradas.</h2>
-    <img class="flip" src="../assets/logo-bowtop-pink.svg" alt="" aria-hidden="true">
+<section id="momentos" class="mom">
+  <div class="wrap">
+    <div class="momh">
+      <h2 class="h2">Uma noite, três entradas.</h2>
+      <div class="tabs" role="tablist" aria-label="Momentos da festa">
+        <button type="button" role="tab" aria-selected="false" data-tab="0">Recepção</button>
+        <button type="button" role="tab" aria-selected="true" data-tab="1">Valsa</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="2">Balada</button>
+      </div>
+    </div>
+    <div class="momb">
+      <div class="momt">
+        <p id="momText" class="momq">O momento mais esperado, com o volume e o brilho que ele pede.</p>
+        <p class="momn">Temos vestidos 2 em 1 e 3 em 1, que transformam seu look ao longo da festa. Fechando os três looks, você ganha uma cortesia especial do ateliê.</p>
+        <button type="button" class="pill hot" id="momBtn" data-open data-look="Valsa" style="margin-top:30px"><span id="momCta">Quero provar o look de valsa</span> <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <div class="momv"><div class="vbox">
+        <video id="momVid" autoplay muted loop playsinline preload="metadata" poster="m-valsa.jpg" aria-label="Vídeo de debutantes descendo a escadaria com vestidos de valsa"><source src="m-valsa.mp4" type="video/mp4"></video>
+        <img id="momImg" src="../assets/detalhe.jpg" alt="Detalhe do bordado de cristais" loading="lazy">
+        <span id="momTag" class="momtag">Valsa</span>
+      </div></div>
+    </div>
   </div>
-  <div class="panels">
-    <article class="panel">
-      <img src="../assets/recepcao.jpg" alt="Debutante em vestido pink de cetim com flor na cintura" loading="lazy" style="object-position:50% 30%">
-      <div class="ov"><h3>Recepção</h3><p>A primeira impressão, aquela que fica nas fotos.</p><button type="button" class="pill" data-open data-look="Recepção">quero provar</button></div>
-    </article>
-    <article class="panel">
-      <img src="../assets/valsa.jpg" alt="Debutante em vestido de valsa azul-noite com saia de camadas bordada" loading="lazy" style="object-position:50% 35%">
-      <div class="ov"><h3>Valsa</h3><p>O momento mais esperado, com o volume e o brilho que ele pede.</p><button type="button" class="pill" data-open data-look="Valsa">quero provar</button></div>
-    </article>
-    <article class="panel">
-      <img src="../assets/balada.jpg" alt="Debutante dançando em vestido curto de franjas prateadas e tênis" loading="lazy" style="object-position:50% 40%">
-      <div class="ov"><h3>Balada</h3><p>Leveza para dançar até o fim, sem perder o glamour.</p><button type="button" class="pill" data-open data-look="Balada">quero provar</button></div>
-    </article>
-  </div>
-  <p class="note">Temos vestidos 2 em 1 e 3 em 1, que transformam seu look ao longo da festa. Fechando os três looks, você ganha uma <b style="color:#EE006C;font-weight:600">cortesia especial</b> do ateliê.</p>
 </section>
 
 <section id="formas">
@@ -308,19 +367,23 @@ footer .bottom{max-width:1240px;margin:0 auto;border-top:1px solid rgba(255,255,
   </div>
 </section>
 
-<section id="atelie" class="tri" style="margin-top:70px">
-  <video autoplay muted loop playsinline preload="metadata" poster="v5.jpg" aria-label="Vídeo do ateliê: araras de vestidos, provas e coroa"><source src="v5.mp4" type="video/mp4"></video>
-  <div class="block softb">
-    <img src="../assets/logo-bowtop-pink.svg" alt="" aria-hidden="true" style="height:58px;width:auto">
-    <h2>Priscila Bonatto</h2>
-    <p>Há mais de 16 anos, o ateliê cria em Curitiba vestidos que contam histórias. Tudo começa com uma conversa para conhecer o estilo de cada debutante. Priscila e sua equipe cuidam da modelagem, dos bordados e dos acabamentos.</p>
-    <div class="facts">
-      <div><strong>Quando começar</strong><span>O ideal é entre 6 e 12 meses antes. Se faltam poucos meses, ainda dá tempo.</span></div>
-      <div><strong>Outras cidades</strong><span>Montamos um cronograma de provas para a sua agenda.</span></div>
+<section id="atelie" class="atl">
+  <div class="wrap atlw">
+    <div class="atimg">
+      <img src="../assets/priscila.jpg" alt="Priscila Bonatto de blazer pink ajustando um manequim no ateliê" class="a1" loading="lazy">
+      <img src="../assets/priscila-equipe.jpg" alt="Priscila Bonatto conversando com uma cliente no ateliê" class="a2" loading="lazy">
     </div>
-    <button type="button" class="pill hot" data-open>agendar minha visita <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="atlt">
+      <h2 class="h2">Priscila Bonatto</h2>
+      <p>Há mais de 16 anos, o Ateliê Priscila Bonatto cria em Curitiba vestidos que contam histórias. Tudo começa com uma conversa para conhecer o estilo de cada debutante e imaginar com ela como quer se sentir na recepção, na valsa e na pista.</p>
+      <p>Priscila e sua equipe cuidam da modelagem, dos bordados e dos acabamentos. Ao se olhar no espelho, cada menina se reconhece no vestido que vai usar para celebrar seus 15 anos.</p>
+      <div class="atf">
+        <div><strong>Quando começar</strong><span>O ideal é entre 6 e 12 meses antes da festa. Se faltam poucos meses, ainda dá tempo.</span></div>
+        <div><strong>Outras cidades</strong><span>Montamos um cronograma de provas pensado para a sua agenda.</span></div>
+      </div>
+      <button type="button" class="pill hot" data-open style="margin-top:36px">Agendar minha visita <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
   </div>
-  <img src="../assets/priscila.jpg" alt="Priscila Bonatto de blazer pink ajustando um manequim no ateliê" loading="lazy" style="object-position:50% 20%">
 </section>
 
 <section class="reviews">
@@ -457,6 +520,23 @@ document.addEventListener('click',function(e){
 document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !modal.hidden) close(); });
 document.querySelectorAll('[data-field]').forEach(function(inp){ inp.addEventListener('input',function(){ st[inp.getAttribute('data-field')]=inp.value; link(); }); });
 link();
+
+
+// momentos: abas trocam vídeo, texto e botão
+var MOM=[
+ {t:'A primeira impressão, aquela que fica nas fotos.',v:'m-recepcao',img:'../assets/recepcao.jpg',alt:'Debutante em vestido pink de cetim com flor na cintura',k:'Recepção',cta:'Quero provar o look de recepção',al:'Vídeo de debutante com vestido vermelho na recepção da festa'},
+ {t:'O momento mais esperado, com o volume e o brilho que ele pede.',v:'m-valsa',img:'../assets/detalhe.jpg',alt:'Detalhe do bordado de cristais',k:'Valsa',cta:'Quero provar o look de valsa',al:'Vídeo de debutantes descendo a escadaria com vestidos de valsa'},
+ {t:'Leveza para dançar até o fim, sem perder o glamour.',v:'m-balada',img:'../assets/balada.jpg',alt:'Debutante dançando em vestido curto de franjas prateadas',k:'Balada',cta:'Quero provar o look de balada',al:'Vídeo de debutante provando vestido curto de franjas no ateliê'}];
+document.querySelectorAll('[data-tab]').forEach(function(b){ b.addEventListener('click',function(){
+  var m=MOM[+b.getAttribute('data-tab')];
+  document.querySelectorAll('[data-tab]').forEach(function(x){ x.setAttribute('aria-selected', x===b?'true':'false'); });
+  document.getElementById('momText').textContent=m.t;
+  document.getElementById('momCta').textContent=m.cta;
+  document.getElementById('momTag').textContent=m.k;
+  document.getElementById('momBtn').setAttribute('data-look',m.k);
+  var v=document.getElementById('momVid'); v.poster=m.v+'.jpg'; v.setAttribute('aria-label',m.al); v.src=m.v+'.mp4'; v.play().catch(function(){});
+  var im=document.getElementById('momImg'); im.src=m.img; im.alt=m.alt;
+}); });
 
 // hero: no celular os 3 vídeos se revezam com barras de progresso
 var vids=[].slice.call(document.querySelectorAll('.trip video')), bars=[].slice.call(document.querySelectorAll('.bars i'));
