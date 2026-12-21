@@ -207,6 +207,25 @@ footer img{filter:brightness(0) saturate(100%) invert(34%) sepia(18%) saturate(1
 .formas-card{position:relative;z-index:2;margin:-84px 16px 0!important;border-radius:22px;padding:34px 24px 36px!important;box-shadow:0 10px 30px rgba(83,45,64,.12)}
 .formas-wrap{padding-bottom:28px}
 }
+
+/* ajustes 21/12 (2): momentos alinhados, setas translúcidas, escadaria */
+#momentos .look .momimg{flex:1.3 1 480px!important;max-width:none!important;margin:0!important;position:relative!important;min-height:0!important;height:620px!important;aspect-ratio:auto!important}
+#momentos .look .momimg>img.mainimg{position:absolute!important;inset:0!important;left:0!important;width:100%!important;height:100%!important;object-fit:cover!important;border-radius:16px}
+#momentos .look .momimg>img.hide-sm{display:none!important}
+#momentos .look.l0 .mainimg{object-position:50% 35%!important}
+#momentos .look.l1 .mainimg{object-position:50% 40%!important}
+#momentos .look.l2 .mainimg{object-position:50% 45%!important}
+#momentos .look>div:first-child{min-height:620px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.mom-seta,.look.l1 .mom-seta.ant,.mom-seta.ant{left:16px}
+.mom-seta.prox{right:16px;left:auto}
+.mom-seta{background:rgba(255,255,255,.22)!important;color:#FFFFFF!important;box-shadow:none!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.45)!important;transition:background .2s,color .2s,border-color .2s}
+.mom-seta:hover,.mom-seta:focus-visible{background:#FFFFFF!important;color:#532D40!important;border-color:#FFFFFF!important}
+.mom-dots,.look.l0 .mom-dots,.look.l2 .mom-dots{left:50%!important}
+@media(max-width:959px){#momentos .look .momimg{height:auto!important;aspect-ratio:4/5!important}#momentos .look>div:first-child{min-height:0}}
+.formas-a{overflow:hidden}
+.formas-a img:first-child{transform:scale(1.28);transform-origin:72% 62%;object-position:50% 62%!important}
+@media(max-width:959px){.formas-a img:first-child{transform:scale(1.32);transform-origin:70% 66%;object-position:50% 60%!important}}
+@media(max-width:720px){#atelie .atimg{aspect-ratio:4/5!important}#atelie .atimg img:first-child{object-position:50% 25%!important}}
 </style></head>
 <body>
 
@@ -387,14 +406,14 @@ footer img{filter:brightness(0) saturate(100%) invert(34%) sepia(18%) saturate(1
     </div>
     <div style="flex:1 1 420px;min-width:0;max-width:600px">
       <h2 class="h2" style="margin:0;font-size:46px;line-height:1.12;font-weight:500">Priscila Bonatto</h2>
-      <p style="margin:24px 0 0;font-size:18px;line-height:1.75;font-weight:300">Há mais de 16 anos, o Ateliê Priscila Bonatto cria em Curitiba vestidos que contam histórias. Tudo começa com uma conversa para conhecer o estilo de cada debutante e imaginar com ela como quer se sentir na recepção, na valsa e na pista.</p>
-      <p style="margin:16px 0 0;font-size:18px;line-height:1.75;font-weight:300">Priscila e sua equipe cuidam da modelagem, dos bordados e dos acabamentos. Ao se olhar no espelho, cada menina se reconhece no vestido que vai usar para celebrar seus 15 anos.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px 40px;margin-top:40px;padding-top:32px;border-top:1px solid rgba(255,255,255,.25)">
+      <p style="margin:24px 0 0;font-size:17px;line-height:1.7;font-weight:300">Há mais de 16 anos, o Ateliê Priscila Bonatto cria em Curitiba vestidos que contam histórias. Tudo começa com uma conversa para conhecer o estilo de cada debutante e imaginar com ela como quer se sentir na recepção, na valsa e na pista.</p>
+      <p style="margin:16px 0 0;font-size:17px;line-height:1.7;font-weight:300">Priscila e sua equipe cuidam da modelagem, dos bordados e dos acabamentos. Ao se olhar no espelho, cada menina se reconhece no vestido que vai usar para celebrar seus 15 anos.</p>
+      <button class="btn btn-pink" type="button" data-act="open" style="display:inline-flex;align-items:center;gap:12px;margin-top:32px;background:#FFA5C2;color:#51263A;border:0;padding:17px 28px;border-radius:999px;font-size:16px;font-weight:500">Agendar minha visita
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px 40px;margin-top:44px;padding-top:32px;border-top:1px solid rgba(255,255,255,.25)">
         <div><p style="margin:0;font-weight:600;font-size:16px">Quando começar</p><p style="margin:6px 0 0;font-size:16px;line-height:1.6;font-weight:300">O ideal é entre 6 e 12 meses antes da festa. Se faltam poucos meses, ainda dá tempo.</p></div>
         <div><p style="margin:0;font-weight:600;font-size:16px">Outras cidades</p><p style="margin:6px 0 0;font-size:16px;line-height:1.6;font-weight:300">Montamos um cronograma de provas pensado para a sua agenda.</p></div>
       </div>
-      <button class="btn btn-pink" type="button" data-act="open" style="display:inline-flex;align-items:center;gap:12px;margin-top:40px;background:#FFA5C2;color:#51263A;border:0;padding:17px 28px;border-radius:999px;font-size:16px;font-weight:500">Agendar minha visita
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
     </div>
   </div>
 </section>
@@ -874,7 +893,7 @@ var sec=document.getElementById('momentos'), DUR=5500, auto=true, visivel=false,
 var seta='<svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 function atual(){for(var i=0;i<radios.length;i++) if(radios[i].checked) return i; return 0;}
 function ir(i){radios[(i+radios.length)%radios.length].checked=true; t0=performance.now();}
-function parar(){auto=false; document.querySelectorAll('.mom-dots b').forEach(function(b){b.style.width='0';});}
+function parar(){t0=performance.now();}
 document.querySelectorAll('#momentos .momimg').forEach(function(box){
   var a=document.createElement('button');a.type='button';a.className='mom-seta ant';a.setAttribute('aria-label','Momento anterior');a.innerHTML='<span style="display:flex;transform:scaleX(-1)">'+seta+'</span>';
   var p=document.createElement('button');p.type='button';p.className='mom-seta prox';p.setAttribute('aria-label','Próximo momento');p.innerHTML=seta;
@@ -890,7 +909,7 @@ radios.forEach(function(r){r.addEventListener('click',parar);});
 if('IntersectionObserver' in window){new IntersectionObserver(function(es){visivel=es[0].isIntersecting; t0=performance.now();},{threshold:.35}).observe(sec);} else visivel=true;
 var calmo=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function tick(now){
-  if(auto && visivel && !calmo){
+  if(auto){
     var k=Math.min(1,(now-t0)/DUR), i=atual();
     document.querySelectorAll('#momentos .look').forEach(function(l){var bs=l.querySelectorAll('.mom-dots b');bs.forEach(function(b,j){b.style.width=j<i?'100%':(j===i?(k*100)+'%':'0');});});
     if(k>=1) ir(i+1);
