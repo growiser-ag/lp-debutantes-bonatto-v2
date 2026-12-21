@@ -163,6 +163,50 @@ footer img{filter:brightness(0) saturate(100%) invert(34%) sepia(18%) saturate(1
 .fotos-modelo img:last-child{top:4%;left:6%;bottom:auto}
 #atelie .atimg img:last-child{bottom:4%!important;width:32%!important}
 @media(max-width:720px){#atelie.pad{padding:0 0 60px!important}#atelie>div{gap:40px!important}#atelie .atimg{max-width:none!important}#atelie>div>div+div{padding:0 22px}}
+
+/* ajustes 21/12: capa mobile em tela cheia, momentos com setas e rotação, formas */
+@media(max-width:800px){
+.capa{min-height:100vh!important;min-height:100svh!important;background:#2B1320!important;color:#FFFFFF!important}
+.capa .fotos-capa{height:100%!important}
+.capa .hslide{height:100%!important;object-position:50% 30%!important}
+.capa>div:first-of-type{display:none!important}
+.capa>div:nth-of-type(2){top:0!important;height:100%!important;background:linear-gradient(180deg,rgba(43,19,32,.55) 0%,rgba(43,19,32,0) 20%,rgba(43,19,32,0) 40%,rgba(43,19,32,.72) 66%,rgba(43,19,32,.94) 100%)!important}
+.capa header.pad{height:auto!important}
+.capa header+.pad{position:absolute!important;left:0;right:0;bottom:0;background:none!important;padding:0 6vw max(26px,4.5svh)!important;text-align:left!important}
+.capa .h1{position:static!important;transform:none!important;top:auto!important;width:auto!important;text-align:left;font-size:clamp(34px,10.4vw,48px)!important;line-height:1.05!important;text-shadow:0 2px 14px rgba(43,19,32,.6)!important}
+.capa .h1+p,.capa p{color:#FFFFFF!important;margin:14px 0 0!important;font-size:clamp(14px,4vw,16px)!important;line-height:1.5!important;max-width:34em}
+.capa p+div{justify-content:flex-start!important;margin-top:20px!important;gap:10px!important}
+.capa header+.pad a.btn-line,.capa p+div a{background:transparent!important;color:#FFFFFF!important;border-color:rgba(255,255,255,.75)!important}
+}
+.momimg{position:relative}
+.mom-seta{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:46px;height:46px;border-radius:999px;border:0;background:rgba(255,255,255,.92);color:#532D40;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 14px rgba(43,19,32,.25);transition:background .2s}
+.mom-seta:hover{background:#FFA5C2}
+.mom-seta.ant{left:calc(14% + 14px)}.mom-seta.prox{right:14px}
+.look.l1 .mom-seta.ant{left:14px}
+.mom-dots{display:flex;gap:6px;position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:3}
+.mom-dots i{display:block;width:26px;height:4px;border-radius:4px;background:rgba(255,255,255,.55);overflow:hidden}
+.mom-dots i b{display:block;height:100%;width:0;background:#FFFFFF}
+.look.l0 .mom-dots,.look.l2 .mom-dots{left:57%}
+@media(max-width:959px){.mom-seta.ant{left:12px!important}.mom-seta.prox{right:12px}.mom-dots,.look.l0 .mom-dots,.look.l2 .mom-dots{left:50%!important}}
+@media(min-width:960px){
+#momentos.sec{padding-top:100px!important;padding-bottom:100px!important}
+#momentos .look .momimg{min-height:620px!important}
+#momentos .look.l1 .momimg{min-height:0!important}
+#momentos .look.l1 .mainimg{height:620px!important;object-fit:cover;object-position:50% 45%}
+.formas-a{min-height:clamp(620px,46vw,760px)!important}
+.formas-a img:first-child{object-position:50% 18%!important}
+.escolha .fotos-modelo{aspect-ratio:auto!important;height:clamp(620px,46vw,760px)!important}
+.escolha .fotos-modelo img:first-child{object-position:50% 62%!important}
+}
+@media(max-width:959px){
+.formas-a{min-height:0!important;aspect-ratio:4/5}
+.formas-a img:first-child{object-position:50% 25%!important}
+.formas-a img:last-child{top:5%!important;left:5%!important;right:auto!important;bottom:auto!important;width:34%!important;height:auto!important;aspect-ratio:4/5;box-shadow:0 0 0 6px #FFFFFF!important}
+.escolha .fotos-modelo{aspect-ratio:4/5!important;height:auto!important}
+.escolha .fotos-modelo img:first-child{object-position:50% 60%!important}
+.formas-card{position:relative;z-index:2;margin:-84px 16px 0!important;border-radius:22px;padding:34px 24px 36px!important;box-shadow:0 10px 30px rgba(83,45,64,.12)}
+.formas-wrap{padding-bottom:28px}
+}
 </style></head>
 <body>
 
@@ -282,24 +326,24 @@ footer img{filter:brightness(0) saturate(100%) invert(34%) sepia(18%) saturate(1
 
 <!-- FORMAS DE VESTIR -->
 <section style="background:#FFFFFF">
-  <div style="display:flex;flex-wrap:wrap-reverse">
-    <div class="panel" style="flex:1 1 480px;min-width:0;background:#FFFFFF;padding:110px 80px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center">
+  <div class="formas-wrap" style="display:flex;flex-wrap:wrap-reverse">
+    <div class="panel formas-card" style="flex:1 1 480px;min-width:0;background:#FFFFFF;padding:110px 80px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center">
       <h2 class="h2" style="margin:0;font-size:46px;line-height:1.12;font-weight:500;max-width:520px">Escolha como ela vai brilhar.</h2>
       <h3 style="margin:48px 0 0;font-size:28px;font-weight:500">Vestidos do acervo</h3>
       <p style="margin:14px 0 0;font-size:18px;line-height:1.7;max-width:500px">Explore nossa coleção, prove diferentes modelos e descubra aquele vestido em que você se reconhece e pelo qual se apaixona.</p>
       <div style="margin-top:32px"><button class="btn btn-black" type="button" data-act="open" style="display:inline-flex;align-items:center;gap:12px;background:#FFFFFF;color:#552F42;border:0;padding:17px 28px;border-radius:999px;font-size:16px;font-weight:500">Agendar uma prova
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div>
     </div>
-    <div style="flex:1 1 480px;min-width:0;position:relative;min-height:640px">
+    <div class="formas-a" style="flex:1 1 480px;min-width:0;position:relative;min-height:640px">
       <img src="assets/escadaria-pink.svg" alt="Vestido pink de camadas na escadaria do castelo" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 75%">
       <img src="assets/laco-costas.webp" alt="Laço de cetim branco sob as luzes da festa" style="position:absolute;left:6%;bottom:7%;width:40%;height:30%;object-fit:cover;border-radius:16px;box-shadow:0 0 0 10px #FFFFFF">
     </div>
   </div>
-  <div style="display:flex;flex-wrap:wrap">
+  <div class="formas-wrap" style="display:flex;flex-wrap:wrap;background:#FFD8E0">
     <div class="escolha" role="group" aria-label="Vestidos de primeira locação">
 <div class="fotos-modelo"><img src="assets/palacio-branco.webp" alt="Vestido branco acetinado com babados diante do castelo"><img src="assets/brilho-rosa.webp" alt="Debutante de vestido rosé com brilho no salão"></div>
 </div>
-    <div class="panel" style="flex:1 1 480px;min-width:0;background:#FFD8E0;padding:110px 80px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center">
+    <div class="panel formas-card" style="flex:1 1 480px;min-width:0;background:#FFD8E0;padding:110px 80px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center">
       <h3 style="margin:0;font-size:28px;font-weight:500">Primeira locação</h3>
       <p style="margin:14px 0 0;font-size:18px;line-height:1.7;max-width:500px">Escolha um vestido já pronto e seja a primeira a usá-lo. Após a reserva, ele fica exclusivo para você até o dia da sua festa.</p>
       <div style="margin-top:32px"><button class="btn btn-black" type="button" data-act="open" style="display:inline-flex;align-items:center;gap:12px;background:#FFFFFF;color:#552F42;border:0;padding:17px 28px;border-radius:999px;font-size:16px;font-weight:500">Reservar minha estreia
@@ -819,6 +863,41 @@ modal.addEventListener('click',function(e){ if(e.target===modal.firstElementChil
 document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !modal.hidden){modal.hidden=true;document.body.style.overflow='';} });
 document.querySelectorAll('[data-field]').forEach(function(inp){inp.addEventListener('input',function(){st[inp.getAttribute('data-field')]=inp.value;link();});});
 link();
+})();
+</script>
+
+<script>
+(function(){
+var radios=[].slice.call(document.querySelectorAll('#momentos input[name="momento"]'));
+if(!radios.length) return;
+var sec=document.getElementById('momentos'), DUR=5500, auto=true, visivel=false, t0=0, raf=null;
+var seta='<svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function atual(){for(var i=0;i<radios.length;i++) if(radios[i].checked) return i; return 0;}
+function ir(i){radios[(i+radios.length)%radios.length].checked=true; t0=performance.now();}
+function parar(){auto=false; document.querySelectorAll('.mom-dots b').forEach(function(b){b.style.width='0';});}
+document.querySelectorAll('#momentos .momimg').forEach(function(box){
+  var a=document.createElement('button');a.type='button';a.className='mom-seta ant';a.setAttribute('aria-label','Momento anterior');a.innerHTML='<span style="display:flex;transform:scaleX(-1)">'+seta+'</span>';
+  var p=document.createElement('button');p.type='button';p.className='mom-seta prox';p.setAttribute('aria-label','Próximo momento');p.innerHTML=seta;
+  var d=document.createElement('div');d.className='mom-dots';d.setAttribute('aria-hidden','true');d.innerHTML='<i><b></b></i><i><b></b></i><i><b></b></i>';
+  box.appendChild(a);box.appendChild(p);box.appendChild(d);
+  a.addEventListener('click',function(){parar();ir(atual()-1);});
+  p.addEventListener('click',function(){parar();ir(atual()+1);});
+  var x0=null;
+  box.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  box.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40){parar();ir(atual()+(dx<0?1:-1));}});
+});
+radios.forEach(function(r){r.addEventListener('click',parar);});
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){visivel=es[0].isIntersecting; t0=performance.now();},{threshold:.35}).observe(sec);} else visivel=true;
+var calmo=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function tick(now){
+  if(auto && visivel && !calmo){
+    var k=Math.min(1,(now-t0)/DUR), i=atual();
+    document.querySelectorAll('#momentos .look').forEach(function(l){var bs=l.querySelectorAll('.mom-dots b');bs.forEach(function(b,j){b.style.width=j<i?'100%':(j===i?(k*100)+'%':'0');});});
+    if(k>=1) ir(i+1);
+  }
+  raf=requestAnimationFrame(tick);
+}
+t0=performance.now(); raf=requestAnimationFrame(tick);
 })();
 </script>
 </body>
