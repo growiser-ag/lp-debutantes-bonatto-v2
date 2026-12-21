@@ -226,6 +226,19 @@ footer img{filter:brightness(0) saturate(100%) invert(34%) sepia(18%) saturate(1
 .formas-a img:first-child{transform:scale(1.28);transform-origin:72% 62%;object-position:50% 62%!important}
 @media(max-width:959px){.formas-a img:first-child{transform:scale(1.32);transform-origin:70% 66%;object-position:50% 60%!important}}
 @media(max-width:720px){#atelie .atimg{aspect-ratio:4/5!important}#atelie .atimg img:first-child{object-position:50% 25%!important}}
+
+/* ajustes 21/12 (3): mini fotos de volta sem mexer na principal; escolha maior */
+#momentos .look .momimg>img.hide-sm{display:block!important;position:absolute!important;left:24px!important;bottom:40px!important;top:auto!important;right:auto!important;width:24%!important;height:30%!important;object-fit:cover;border-radius:16px;box-shadow:0 0 0 8px #FFD8E0!important;z-index:2}
+@media(max-width:720px){#momentos .look .momimg>img.hide-sm{display:none!important}}
+@media(min-width:960px){
+#momentos.sec{padding-top:80px!important;padding-bottom:80px!important}
+#momentos .look .momimg{height:580px!important}
+#momentos .look>div:first-child{min-height:580px}
+#momentos .look{margin-top:36px!important}
+.formas-a{min-height:clamp(720px,52vw,880px)!important}
+.formas-a img:first-child{transform:scale(1.1)!important;transform-origin:72% 35%!important;object-position:50% 38%!important}
+.escolha .fotos-modelo{height:clamp(720px,52vw,880px)!important}
+}
 </style></head>
 <body>
 
@@ -327,7 +340,8 @@ footer img{filter:brightness(0) saturate(100%) invert(34%) sepia(18%) saturate(1
         <button class="btn btn-pink" type="button" data-act="open" style="display:inline-flex;align-items:center;gap:12px;margin-top:32px;background:#FFA5C2;color:#51263A;border:0;padding:17px 28px;border-radius:999px;font-size:16px;font-weight:500"><span >Quero provar o look de valsa</span>
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
       </div>
-      <div class="momimg" style="flex:1.3 1 480px;min-width:0;max-width:660px;margin:auto"><img class="mainimg" src="assets/flores-branco.svg" alt="Debutante com vestido branco de um ombro só, laço na cintura e saia aberta em movimento entre flores vermelhas" style="display:block;width:100%;height:auto;border-radius:16px"></div>
+      <div class="momimg" style="flex:1.3 1 480px;min-width:0;max-width:660px;margin:auto"><img class="mainimg" src="assets/flores-branco.svg" alt="Debutante com vestido branco de um ombro só, laço na cintura e saia aberta em movimento entre flores vermelhas" style="display:block;width:100%;height:auto;border-radius:16px">
+        <img class="hide-sm" src="assets/valsa.jpg" alt="Debutante de frente em vestido azul-noite com estrelas bordadas" style="object-fit:cover;object-position:50% 30%;border-radius:16px"></div>
     </div>
   <div class="look l2" style="display:flex;flex-wrap:wrap-reverse;gap:40px 64px;align-items:center;margin-top:44px">
       <div style="flex:1 1 340px;min-width:0;max-width:460px">
